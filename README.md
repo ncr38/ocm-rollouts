@@ -10,7 +10,7 @@ Multi-cluster progressive delivery operator built on Open Cluster Management (OC
 
 ### Controller Implementation
 - **[Rollout Controller](docs/rollout-controller.md)** - Main orchestrator managing RevisionSet lifecycle and progressive rollout execution
-- **[RevisionSet Controller](docs/revisionset-controller.md)** - Generates Helm manifests and creates ManifestWorks for target clusters
+- **[RevisionSet Controller](docs/revisionset-controller.md)** - Generates Helm manifests and creates/updates ManifestWorks for target clusters
 
 ## 🚀 Quick Overview
 
